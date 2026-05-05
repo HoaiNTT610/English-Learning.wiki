@@ -13,7 +13,8 @@ Cực kỳ vui mừng, hạnh phúc. Thường đi với cấu trúc overjoyed +
 </pre>
 
 <pre>
-Thì Tương lai hoàn thành dùng để nhấn mạnh một hành động sẽ hoàn tất trước một thời điểm hoặc một hành động khác trong tương lai
+Thì Tương lai hoàn thành
+- dùng để nhấn mạnh một hành động sẽ hoàn tất trước một thời điểm hoặc một hành động khác trong tương lai
 Cấu trúc: S + will have + V3/ed
 We will have talked with the clients before we go to Austin. 
 (Chúng tôi sẽ đã nói chuyện xong với khách hàng trước khi đi Austin)
