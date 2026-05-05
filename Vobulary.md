@@ -51,3 +51,28 @@ Một hành động hoặc trạng thái vừa mới xảy ra.
 => dùng: 'very', 'by far', và 'far and away'
 </pre>
 
+<pre>
+Tính từ ghép (Compound Adjectives)
+- phần thứ hai là phần quan trọng hơn và được bổ nghĩa bởi phần thứ nhất
+- Phần thứ hai có thể là:
++ Tính từ: Ví dụ như ice-cold (lạnh như băng).
++ V-ing: Ví dụ như heartbreaking (đau lòng).
++ V-ed/V3: Ví dụ như well-deserved (xứng đáng), hand-held (cầm tay).
++ Danh từ + đuôi '-ed': Ví dụ như bad-tempered (nóng tính), fair-haired (tóc vàng hoe).
++ Trường hợp khác: secondhand (đồ cũ/dùng rồi), 18-month (18 tháng), four-year (bốn năm).
+
+Quy tắc sử dụng dấu gạch nối (Hyphen -)
+- DÙNG dấu gạch nối: Khi tính từ ghép đứng trước danh từ mà nó bổ nghĩa.
++ Ví dụ: a well-trained taxi driver (một tài xế taxi được đào tạo bài bản).
++ Ví dụ: time-sensitive material (tài liệu có tính thời điểm/nhạy cảm về thời gian).
+- KHÔNG DÙNG dấu gạch nối: Khi tính từ ghép đứng sau danh từ.
++ Ví dụ: Our drivers are well trained.
++ Ví dụ: He is best known for his stories.
+- KHÔNG DÙNG dấu gạch nối: Khi tính từ ghép bắt đầu bằng: Trạng từ đuôi '-ly'
++ Ví dụ: a highly trained secretary (một thư ký có trình độ cao)
+- KHÔNG DÙNG dấu gạch nối: Khi tính từ ghép bắt đầu bằng: too, very, hoặc much
++ Ví dụ: a very contrived plot (một cốt truyện rất khiên cưỡng).
++ Ví dụ: a too hasty decision (một quyết định quá vội vàng).
+</pre>
+
+
