@@ -23,6 +23,20 @@ We will have talked with the clients before we go to Austin.
 </pre>
 
 <pre>
+Thì Quá khứ hoàn thành (Past Perfect)
+Được dùng để diễn tả:
+Trình tự hai sự kiện trong quá khứ:
+- hành động xảy ra trước dùng Quá khứ hoàn thành
+- hành động xảy ra sau dùng Quá khứ đơn
+
+Một trạng thái hoặc hành động bắt đầu trong quá khứ và tiếp diễn đến một thời điểm muộn hơn cũng trong quá khứ.
+
+Một hành động hoặc trạng thái vừa mới xảy ra.
+- Trong trường hợp này, từ 'just' thường được sử dụng kèm với thì Quá khứ hoàn thành đơn.
+- Cấu trúc thường là: had + just + V3/ed.
+</pre>
+
+<pre>
 1. Nhấn mạnh So sánh hơn (Comparatives of superiority)
 Để nhấn mạnh "hơn rất nhiều" hoặc "thậm chí còn hơn"
 => sử dụng các từ: 'much', 'far', 'even', 'no', và 'any'.
@@ -36,3 +50,4 @@ We will have talked with the clients before we go to Austin.
 Để khẳng định một cái gì đó là "vượt trội nhất", "nhất từ trước đến nay"
 => dùng: 'very', 'by far', và 'far and away'
 </pre>
+
