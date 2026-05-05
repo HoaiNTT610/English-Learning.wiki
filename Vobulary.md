@@ -21,3 +21,18 @@ We will have talked with the clients before we go to Austin.
 = We will talk with the clients before we go to Austin.
 (Chúng tôi sẽ nói chuyện với khách hàng trước khi đi Austin).
 </pre>
+
+<pre>
+1. Nhấn mạnh So sánh hơn (Comparatives of superiority)
+Để nhấn mạnh "hơn rất nhiều" hoặc "thậm chí còn hơn"
+=> sử dụng các từ: 'much', 'far', 'even', 'no', và 'any'.
+
+2. Nhấn mạnh So sánh bằng (Comparatives of equality)
+Để nhấn mạnh sự chênh lệch trong cấu trúc so sánh bằng (as... as)
+=> dùng 'not nearly' (không bằng một chút nào)
+=> hoặc dùng các trạng từ chỉ con số (như gấp đôi, gấp ba)
+
+3. Nhấn mạnh So sánh nhất (Superlatives)
+Để khẳng định một cái gì đó là "vượt trội nhất", "nhất từ trước đến nay"
+=> dùng: 'very', 'by far', và 'far and away'
+</pre>
