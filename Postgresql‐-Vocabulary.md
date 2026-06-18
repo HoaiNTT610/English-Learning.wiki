@@ -483,3 +483,65 @@ Dạng 4: Multiple nouns
 the problem of the performance of the query
 => query performance issue
 </pre>
+
+# C. Ví dụ
+
+<pre>
+Trong một hệ thống, tôi nhận thấy việc tạo quá nhiều index
+giúp tăng tốc độ đọc
+nhưng lại làm chậm hiệu năng ghi (insert/update)
+</pre>
+
+<pre>
+BƯỚC 1: Hiểu ý (logic gốc)
+tạo quá nhiều index → đọc nhanh hơn → nhưng ghi chậm hơn
+👉 Đây là:
+- Problem: system có issue
+- Cause: too many indexes
+- Effect 1: improve read performance
+- Effect 2: degrade write performance
+👉 Key concept:
+- trade-off between read and write performance
+</pre>
+
+<pre>
+BƯỚC 2: Chuyển sang “chunk”
+❌ Đừng nghĩ:
+- tạo index → create index
+- làm chậm → make slow
+Chuyển thành chunk:
+- excessive indexing
+- read performance improvement
+- write performance degradation
+- insert/update operations
+- index maintenance overhead
+- trade-off
+</pre>
+
+<pre>
+BƯỚC 3: Noun Phrase Compression
+Câu gốc dài:
+việc tạo quá nhiều index làm chậm ghi
+
+✅ Nén lại:
+excessive indexing
+write performance degradation
+index maintenance overhead
+</pre>
+
+<pre>
+BƯỚC 4: Cause–Effect
+👉 Ta cần cấu trúc: X → leads to → Y
+Áp dụng:
+excessive indexing → leads to write performance degradation
+</pre>
+
+<pre>
+BƯỚC 5: Verb Upgrade
+❌ dùng: make slow
+✅ dùng:
+- improve
+- degrade
+- impact
+- affect
+</pre>
