@@ -139,63 +139,93 @@ Chunking (nói theo “cụm”, không phải từ)
 <pre>
 🧠 1. Query & Performance (dùng nhiều nhất)
 poor query performance
+=> hiệu năng truy vấn kém
 query performance degradation
-inefficient query pattern
-optimize query performance
-analyze the execution plan
-identify performance bottlenecks
-reduce query latency
-improve query efficiency
-eliminate full table scans
-leverage indexes effectively
+=> hiệu năng truy vấn bị suy giảm (so với trước)
+Khác nhau:
+- poor = vốn đã chậm
+- degradation = trước nhanh, giờ chậm
 
-📌 Ví dụ:
-I analyzed the execution plan to identify performance bottlenecks.
+inefficient query pattern
+=> cách viết query không hiệu quả
+optimize query performance
+=> tối ưu hiệu năng truy vấn
+analyze the execution plan
+=> phân tích kế hoạch thực thi
+identify performance bottlenecks
+=> xác định điểm nghẽn hiệu năng
+reduce query latency
+=> giảm độ trễ của query => query chạy nhanh hơn
+improve query efficiency
+=> cải thiện hiệu quả của query
+eliminate /iˈlɪm.ə.neɪt/ full table scans
+=> loại bỏ việc quét toàn bộ bảng
+leverage /ˈlev.ɚ.ɪdʒ/ indexes effectively
+=> tận dụng index một cách hiệu quả
 </pre>
 
 <pre>
 ⚙️ 2. Indexing (rất hay dùng)
 appropriate indexing strategy
+=> chiến lược tạo index phù hợp => quyết định tạo index nào
 index usage optimization
+=> tối ưu cách sử dụng index
+=> Không phải tạo index mới → mà là làm sao để query dùng index hiệu quả hơn
 inefficient index usage
+=> sử dụng index không hiệu quả
+=> có index nhưng không dùng hoặc dùng sai cách
 high index selectivity
+=> index có độ chọn lọc cao (càng cao → càng hiệu quả)
 composite index design
+=> thiết kế index nhiều cột
 avoid unnecessary indexes
-index maintenance overhead
+=> tránh tạo index không cần thiết
+index maintenance overhead(overhead = chi phí hệ thống phải trả)
+=> chi phí duy trì index, gồm: update index khi insert/update => tốn CPU / disk
 balance read and write performance
-
-📌 Ví dụ:
-I designed an appropriate indexing strategy to balance read and write performance.
+=> cân bằng hiệu năng đọc và ghi
 </pre>
 
 <pre>
 🔄 3. Transactions & Concurrency
 high concurrent workload
+=> khối lượng truy cập đồng thời cao
+=> nhiều user truy cập cùng lúc => hệ thống chịu tải lớn
 transaction management
+=> quản lý transaction
 reduce lock contention
+=> giảm tranh chấp lock
 avoid long-running transactions
+=> tránh transaction chạy lâu
 transaction isolation level
+=> mức độ cô lập transaction
 handle deadlocks effectively
+=> xử lý deadlock hiệu quả
 improve transaction throughput
+=> tăng thông lượng transaction (throughput = số transaction xử lý / giây)
 minimize locking overhead
-
-📌 Ví dụ:
-I reduced lock contention by keeping transactions short.
+=> giảm chi phí do locking(overhead = chi phí hệ thống phải trả)
 </pre>
 
 <pre>
-🛠️ 4. PostgreSQL Internals (DBA rất thích)
+🛠️ 4. PostgreSQL Internals
 WAL archiving configuration
+=> cấu hình lưu trữ WAL (Write-Ahead Log)
 autovacuum tuning
+=> tối ưu cấu hình autovacuum
 vacuum and analyze operations
+=> các thao tác VACUUM và ANALYZE
 table bloat issue
+=> tình trạng bảng bị phình (bloat)
+=> Khi: nhiều update/delete => space không được reclaim
 memory configuration tuning
+=> tối ưu cấu hình bộ nhớ
 checkpoint configuration
+=> cấu hình checkpoint
 disk I/O bottlenecks
-optimize resource utilization
-
-📌 Ví dụ:
-I tuned autovacuum settings to reduce table bloat.
+=> điểm nghẽn về I/O disk
+optimize resource utilization /ˌjuː.tɪ.laɪˈzeɪ.ʃən/
+=> tối ưu việc sử dụng resource
 </pre>
 
 <pre>
@@ -203,14 +233,20 @@ I tuned autovacuum settings to reduce table bloat.
 backup and recovery strategy
 point-in-time recovery (PITR)
 data durability guarantee
+=> đảm bảo độ bền dữ liệu (không bị mất)
 minimize data loss
+=> giảm thiểu mất dữ liệu
+👉 Không phải = 0 → mà là giảm tối đa có thể
 ensure backup reliability
+=> đảm bảo backup có thể dùng được
 perform restore testing
 disaster recovery planning
+=> lập kế hoạch khôi phục khi thảm họa
 meet RPO and RTO requirements
-
-📌 Ví dụ:
-I implemented WAL archiving to support point-in-time recovery.
+=> Nghĩa:
+- RPO (Recovery Point Objective) → mất bao nhiêu data chấp nhận được
+- RTO (Recovery Time Objective) → mất bao lâu để hệ thống lên lại
+👉 Khi dùng: thiết kế hệ thống HA/backup
 </pre>
 
 <pre>
@@ -218,49 +254,60 @@ I implemented WAL archiving to support point-in-time recovery.
 streaming replication setup
 read replica configuration
 failover mechanism
+=> cơ chế chuyển đổi khi hệ thống lỗi
 high availability architecture
+=> kiến trúc đảm bảo hệ thống luôn hoạt động
 load distribution
+=> phân phối tải
+👉 Khi: chia request giữa nhiều server
 replication lag monitoring
 ensure service continuity
+=> đảm bảo dịch vụ không bị gián đoạn
 scale read workload
-
-📌 Ví dụ:
-I configured read replicas to scale read workloads.
+=> mở rộng khả năng xử lý read
 </pre>
 
 <pre>
 ⚡ 7. System & Performance
 high system throughput
+=> thông lượng hệ thống cao
+→ xử lý được nhiều request / transaction mỗi giây
 low latency response
-handle peak traffic
-system performance optimization
-resource utilization efficiency
-connection pooling mechanism
-reduce system overhead
-improve scalability
 
-📌 Ví dụ:
-Connection pooling helped reduce system overhead.
+handle peak traffic
+=> xử lý lưu lượng cao điểm
+system performance optimization
+=> tối ưu hiệu năng hệ thống
+resource utilization efficiency
+=> hiệu quả sử dụng resource 
+connection pooling mechanism
+=> cơ chế connection pooling 
+reduce system overhead
+=> giảm chi phí hệ thống (overhead)
+improve scalability
+=> cải thiện khả năng mở rộng
 </pre>
 
 <pre>
 🧩 8. Data & Reporting (SQL Dev hay dùng)
-data aggregation logic
-prevent data duplication
-ensure data accuracy
+data aggregation /ˈæɡ.rə.ɡət/ logic
+=> logic tổng hợp dữ liệu
+prevent /prɪˈvent/ data duplication
+=> ngăn dữ liệu bị trùng lặp
+ensure data accuracy /ˈæk.jɚ.ə.si/
+=> đảm bảo dữ liệu chính xác
 handle one-to-many relationships
+=> xử lý quan hệ một-nhiều
 correct aggregation level
+=> mức độ tổng hợp đúng
 reporting requirements
 data consistency validation
+=> kiểm tra tính nhất quán dữ liệu
 optimize reporting queries
-
-📌 Ví dụ:
-I ensured correct aggregation levels to prevent data duplication.
 </pre>
 
 <pre>
-🔥 9. “Super chunks” (câu nào cũng dùng được)
-👉 Bạn nên thuộc lòng mấy cụm này:
+🔥 9. “Super chunks”
 identify the root cause
 address the issue
 resolve the problem
