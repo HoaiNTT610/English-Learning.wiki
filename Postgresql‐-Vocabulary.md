@@ -132,10 +132,11 @@ This helped reduce...
 This ensured...
 </pre>
 
-## Chunking
+## 2. Chunking
 
 Chunking (nói theo “cụm”, không phải từ)
 
+<pre>
 🧠 1. Query & Performance (dùng nhiều nhất)
 poor query performance
 query performance degradation
@@ -149,9 +150,10 @@ eliminate full table scans
 leverage indexes effectively
 
 📌 Ví dụ:
-
 I analyzed the execution plan to identify performance bottlenecks.
+</pre>
 
+<pre>
 ⚙️ 2. Indexing (rất hay dùng)
 appropriate indexing strategy
 index usage optimization
@@ -163,9 +165,10 @@ index maintenance overhead
 balance read and write performance
 
 📌 Ví dụ:
-
 I designed an appropriate indexing strategy to balance read and write performance.
+</pre>
 
+<pre>
 🔄 3. Transactions & Concurrency
 high concurrent workload
 transaction management
@@ -177,9 +180,10 @@ improve transaction throughput
 minimize locking overhead
 
 📌 Ví dụ:
-
 I reduced lock contention by keeping transactions short.
+</pre>
 
+<pre>
 🛠️ 4. PostgreSQL Internals (DBA rất thích)
 WAL archiving configuration
 autovacuum tuning
@@ -191,9 +195,10 @@ disk I/O bottlenecks
 optimize resource utilization
 
 📌 Ví dụ:
-
 I tuned autovacuum settings to reduce table bloat.
+</pre>
 
+<pre>
 💾 5. Backup & Recovery
 backup and recovery strategy
 point-in-time recovery (PITR)
@@ -205,9 +210,10 @@ disaster recovery planning
 meet RPO and RTO requirements
 
 📌 Ví dụ:
-
 I implemented WAL archiving to support point-in-time recovery.
+</pre>
 
+<pre>
 🌐 6. Replication & High Availability
 streaming replication setup
 read replica configuration
@@ -219,9 +225,10 @@ ensure service continuity
 scale read workload
 
 📌 Ví dụ:
-
 I configured read replicas to scale read workloads.
+</pre>
 
+<pre>
 ⚡ 7. System & Performance
 high system throughput
 low latency response
@@ -233,9 +240,10 @@ reduce system overhead
 improve scalability
 
 📌 Ví dụ:
-
 Connection pooling helped reduce system overhead.
+</pre>
 
+<pre>
 🧩 8. Data & Reporting (SQL Dev hay dùng)
 data aggregation logic
 prevent data duplication
@@ -247,13 +255,12 @@ data consistency validation
 optimize reporting queries
 
 📌 Ví dụ:
-
 I ensured correct aggregation levels to prevent data duplication.
+</pre>
 
+<pre>
 🔥 9. “Super chunks” (câu nào cũng dùng được)
-
 👉 Bạn nên thuộc lòng mấy cụm này:
-
 identify the root cause
 address the issue
 resolve the problem
@@ -262,148 +269,140 @@ ensure system stability
 optimize overall performance
 reduce resource consumption
 enhance system reliability
+</pre>
 
 ## 3. Verb Upgrade
+
+<pre>
 🧠 1. Analyze – phân tích
-
 👉 Dùng khi:
-
-xem execution plan
-tìm nguyên nhân vấn đề
-
+- xem execution plan
+- tìm nguyên nhân vấn đề
 📌 Nghĩa: phân tích chi tiết để hiểu vấn đề
-
 📌 Ví dụ:
-
 I analyzed the execution plan to identify performance bottlenecks.
-
 👉 Không dùng “check” → quá yếu
+</pre>
 
+<pre>
 ⚙️ 2. Optimize – tối ưu
-
 👉 Dùng khi:
-
-cải thiện performance
-tuning query / system
-
+- cải thiện performance
+- tuning query / system
 📌 Nghĩa: tối ưu để đạt hiệu năng tốt nhất
-
 📌 Ví dụ:
-
 I optimized the query to reduce execution time.
-
 👉 mạnh hơn “improve”
+</pre>
 
+<pre>
 🔥 3. Leverage – tận dụng (rất hay dùng)
-
 👉 Dùng khi:
-
 tận dụng index, feature, tool
-
 📌 Nghĩa: tận dụng hiệu quả cái có sẵn
-
 📌 Ví dụ:
-
 I leveraged indexes to improve query performance.
+</pre>
 
-👉 từ này = “senior vibe” cực mạnh
-
+<pre>
 🚀 4. Improve – cải thiện
-
 👉 Dùng khi:
-
 nói chung chung (safe verb)
-
 📌 Nghĩa: cải thiện (không nhất thiết tối ưu)
-
 📌 Ví dụ:
-
 This improved overall system performance.
-
 👉 nhẹ hơn “optimize”
+</pre>
 
+<pre>
 📉 5. Reduce – giảm
-
 👉 Dùng khi:
-
 giảm latency, load, data, errors
-
 📌 Nghĩa: làm giảm số lượng/mức độ
-
 📌 Ví dụ:
-
 This helped reduce query latency.
+</pre>
 
+<pre>
 🔍 6. Identify – xác định
-
 👉 Dùng khi:
-
 tìm ra nguyên nhân / bottleneck
-
 📌 Nghĩa: xác định chính xác
-
 📌 Ví dụ:
-
 I identified the root cause of the issue.
-
 👉 thường đi với: root cause
+</pre>
 
+<pre>
 🛠️ 7. Resolve – giải quyết (triệt để)
-
 👉 Dùng khi:
-
 fix xong vấn đề
-
 📌 Nghĩa: giải quyết hoàn toàn
-
 📌 Ví dụ:
-
 I resolved the performance issue.
-
 👉 mạnh hơn “fix”
+</pre>
 
+<pre>
 ⚡ 8. Address – xử lý (có hệ thống)
-
 👉 Dùng khi:
-
 xử lý vấn đề (chưa chắc triệt để)
-
 📌 Nghĩa: giải quyết theo hướng tiếp cận
-
 📌 Ví dụ:
-
 I addressed the issue by rewriting the query.
-
 👉 subtle nhưng rất hay dùng trong interview
+</pre>
 
+<pre>
 🛡️ 9. Ensure – đảm bảo
-
 👉 Dùng khi:
-
 nói về reliability, correctness
-
 📌 Nghĩa: đảm bảo điều gì đó xảy ra
-
 📌 Ví dụ:
-
 This ensures data consistency.
-
 👉 cực kỳ hay dùng
+</pre>
 
+<pre>
 ✨ 10. Enhance – nâng cao (level cao hơn improve)
-
 👉 Dùng khi:
-
 nâng cấp hệ thống / tính năng
-
 📌 Nghĩa: cải thiện theo hướng nâng cấp
-
 📌 Ví dụ:
-
 This enhanced system scalability.
-
 👉 formal hơn “improve”
+</pre>
 
 ## 4. Cause–Effect Thinking
 
-Cause–Effect Thinking (logic rõ ràng)
+Cause–Effect Thinking (logic rõ ràng). cấu trúc Cause–Effect:
+
+<pre>
+🧩 Pattern 1: due to / because of
+📌 Công thức: Effect + due to + Cause
+📌 Ví dụ:
+The query was slow due to poor indexing.
+</pre>
+
+<pre>
+🧩 Pattern 2: which led to / resulted in
+👉 Dùng để nối tiếp hậu quả
+📌 Công thức: Cause, which led to Effect
+📌 Ví dụ:
+The query did not use indexes, which resulted in full table scans.
+</pre>
+
+<pre>
+🧩 Pattern 3: caused by
+👉 đảo ngược (effect trước)
+📌 Công thức: Effect + was caused by + Cause
+📌 Ví dụ:
+The issue was caused by inefficient query design.
+</pre>
+
+<pre>
+🧩 Pattern 4: therefore / as a result
+👉 dùng để kết luận
+📌 Ví dụ:
+The database had too many connections; therefore, performance degraded.
+</pre>
