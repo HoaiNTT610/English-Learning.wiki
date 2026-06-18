@@ -453,3 +453,33 @@ The issue was caused by inefficient query design.
 📌 Ví dụ:
 The database had too many connections; therefore, performance degraded.
 </pre>
+
+## 5. Noun Phrase Compression
+<pre>
+Ví dụ:
+- data duplication issue
+- high-load system
+- slow-running query
+</pre>
+
+<pre>
+Các kỹ thuật:
+Dạng 1: Verb → Noun
+duplicate data => data duplication
+optimize query => query optimization
+perform analysis => performance analysis
+
+Dạng 2: Clause → Noun phrase
+the issue that is related to performance
+=> performance-related issue
+
+Dạng 3: Adjective + Noun
+the query that is inefficient
+=> inefficient query
+the system that has high concurrency
+=> high-concurrency system
+
+Dạng 4: Multiple nouns
+the problem of the performance of the query
+=> query performance issue
+</pre>
