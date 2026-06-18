@@ -1,4 +1,4 @@
-# Từ vựng
+# A. Từ vựng
 
 <pre>
 🧠 1. Core Database Concepts (nền tảng)
@@ -99,7 +99,9 @@ Maintainability – khả năng bảo trì
 Optimization strategy/ˈstræt̬.ə.dʒi/ – chiến lược tối ưu
 </pre>
 
-# Pattern
+# B. Kỹ thuật
+
+## 1. Pattern
 <pre>
 🔹 Problem
 I encountered an issue where...
@@ -129,3 +131,140 @@ This improved...
 This helped reduce...
 This ensured...
 </pre>
+
+## Chunking
+
+Chunking (nói theo “cụm”, không phải từ)
+
+🧠 1. Query & Performance (dùng nhiều nhất)
+poor query performance
+query performance degradation
+inefficient query pattern
+optimize query performance
+analyze the execution plan
+identify performance bottlenecks
+reduce query latency
+improve query efficiency
+eliminate full table scans
+leverage indexes effectively
+
+📌 Ví dụ:
+
+I analyzed the execution plan to identify performance bottlenecks.
+
+⚙️ 2. Indexing (rất hay dùng)
+appropriate indexing strategy
+index usage optimization
+inefficient index usage
+high index selectivity
+composite index design
+avoid unnecessary indexes
+index maintenance overhead
+balance read and write performance
+
+📌 Ví dụ:
+
+I designed an appropriate indexing strategy to balance read and write performance.
+
+🔄 3. Transactions & Concurrency
+high concurrent workload
+transaction management
+reduce lock contention
+avoid long-running transactions
+transaction isolation level
+handle deadlocks effectively
+improve transaction throughput
+minimize locking overhead
+
+📌 Ví dụ:
+
+I reduced lock contention by keeping transactions short.
+
+🛠️ 4. PostgreSQL Internals (DBA rất thích)
+WAL archiving configuration
+autovacuum tuning
+vacuum and analyze operations
+table bloat issue
+memory configuration tuning
+checkpoint configuration
+disk I/O bottlenecks
+optimize resource utilization
+
+📌 Ví dụ:
+
+I tuned autovacuum settings to reduce table bloat.
+
+💾 5. Backup & Recovery
+backup and recovery strategy
+point-in-time recovery (PITR)
+data durability guarantee
+minimize data loss
+ensure backup reliability
+perform restore testing
+disaster recovery planning
+meet RPO and RTO requirements
+
+📌 Ví dụ:
+
+I implemented WAL archiving to support point-in-time recovery.
+
+🌐 6. Replication & High Availability
+streaming replication setup
+read replica configuration
+failover mechanism
+high availability architecture
+load distribution
+replication lag monitoring
+ensure service continuity
+scale read workload
+
+📌 Ví dụ:
+
+I configured read replicas to scale read workloads.
+
+⚡ 7. System & Performance
+high system throughput
+low latency response
+handle peak traffic
+system performance optimization
+resource utilization efficiency
+connection pooling mechanism
+reduce system overhead
+improve scalability
+
+📌 Ví dụ:
+
+Connection pooling helped reduce system overhead.
+
+🧩 8. Data & Reporting (SQL Dev hay dùng)
+data aggregation logic
+prevent data duplication
+ensure data accuracy
+handle one-to-many relationships
+correct aggregation level
+reporting requirements
+data consistency validation
+optimize reporting queries
+
+📌 Ví dụ:
+
+I ensured correct aggregation levels to prevent data duplication.
+
+🔥 9. “Super chunks” (câu nào cũng dùng được)
+
+👉 Bạn nên thuộc lòng mấy cụm này:
+
+identify the root cause
+address the issue
+resolve the problem
+improve performance significantly
+ensure system stability
+optimize overall performance
+reduce resource consumption
+enhance system reliability
+
+## 3. Verb Upgrade
+
+## 4. Cause–Effect Thinking
+
+Cause–Effect Thinking (logic rõ ràng)
