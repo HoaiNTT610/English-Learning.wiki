@@ -47,10 +47,10 @@ Throughput /ˈθruː.pʊt/– thông lượng
 <pre>
 🛠️ 5. PostgreSQL Internals (DBA cực hay hỏi)
 WAL (Write-Ahead Logging) – ghi log trước
-Checkpoint – điểm ghi dữ liệu xuống disk
+Checkpoint  /ˈtʃek.pɔɪnt/ – điểm ghi dữ liệu xuống disk
 Autovacuum – tự động dọn dẹp
-Vacuum / Vacuum analyze – thu hồi space / update stats
-Table bloat – phình bảng
+Vacuum / Vacuum analyze /ˈæn.əl.aɪz/ – thu hồi space / update stats
+Table bloat  /bloʊt/ – phình bảng
 MVCC (Multi-Version Concurrency Control)
 Background writer – process ghi nền
 </pre>
@@ -63,36 +63,36 @@ WAL archiving – lưu WAL
 PITR (Point-In-Time Recovery)
 RPO (Recovery Point Objective)
 RTO (Recovery Time Objective)
-Data durability – độ bền dữ liệu
+Data durability  /ˌdʊr.əˈbɪl.ə.t̬i/ – độ bền dữ liệu
 </pre>
 
 <pre>
 🌐 7. Replication & Scaling
 Replication – nhân bản dữ liệu
-Streaming replication
+Streaming  /ˈstriː.mɪŋ/ replication
 Read replica – bản sao đọc
-Failover – chuyển đổi khi lỗi
-High availability (HA) – sẵn sàng cao
-Sharding – chia nhỏ dữ liệu
-Partitioning – phân vùng bảng
+Failover /ˈfeɪlˌəʊvə/ – chuyển đổi khi lỗi
+High availability /əˌveɪ.ləˈbɪl.ə.t̬i/ (HA) – sẵn sàng cao
+Sharding  /ʃɑːrding/– chia nhỏ dữ liệu
+Partitioning /pɑːrˈtɪʃ.ən/– phân vùng bảng
 </pre>
 
 <pre>
 ⚡ 8. Performance & System
-Performance bottleneck – điểm nghẽn
-Latency – độ trễ
+Performance bottleneck ˈbɑː.t̬əl.nek/ – điểm nghẽn
+Latency /ˈleɪ.tən.si/ – độ trễ
 System throughput – thông lượng hệ thống
-Connection pooling – quản lý connection
+Connection pooling /ˈpuːlɪŋ/ – quản lý connection
 Caching – cache dữ liệu
-Resource utilization – sử dụng tài nguyên
+Resource utilization  /ˌjuː.tɪ.laɪˈzeɪ.ʃən/ – sử dụng tài nguyên
 </pre>
 
 <pre>
 🎯 9. Từ “ăn điểm” trong interview (nên dùng nhiều)
-Root cause – nguyên nhân gốc
+Root cause /kɔːz/ – nguyên nhân gốc
 Trade-off – đánh đổi
-Scalability – khả năng mở rộng
-Reliability – độ tin cậy
+Scalability /ˌskeɪ.ləˈbɪl.ə.t̬i/ – khả năng mở rộng
+Reliability /rɪˌlaɪ.əˈbɪl.ə.t̬i/ – độ tin cậy
 Maintainability – khả năng bảo trì
-Optimization strategy – chiến lược tối ưu
+Optimization strategy/ˈstræt̬.ə.dʒi/ – chiến lược tối ưu
 </pre>
