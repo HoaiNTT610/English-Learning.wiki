@@ -264,6 +264,145 @@ reduce resource consumption
 enhance system reliability
 
 ## 3. Verb Upgrade
+🧠 1. Analyze – phân tích
+
+👉 Dùng khi:
+
+xem execution plan
+tìm nguyên nhân vấn đề
+
+📌 Nghĩa: phân tích chi tiết để hiểu vấn đề
+
+📌 Ví dụ:
+
+I analyzed the execution plan to identify performance bottlenecks.
+
+👉 Không dùng “check” → quá yếu
+
+⚙️ 2. Optimize – tối ưu
+
+👉 Dùng khi:
+
+cải thiện performance
+tuning query / system
+
+📌 Nghĩa: tối ưu để đạt hiệu năng tốt nhất
+
+📌 Ví dụ:
+
+I optimized the query to reduce execution time.
+
+👉 mạnh hơn “improve”
+
+🔥 3. Leverage – tận dụng (rất hay dùng)
+
+👉 Dùng khi:
+
+tận dụng index, feature, tool
+
+📌 Nghĩa: tận dụng hiệu quả cái có sẵn
+
+📌 Ví dụ:
+
+I leveraged indexes to improve query performance.
+
+👉 từ này = “senior vibe” cực mạnh
+
+🚀 4. Improve – cải thiện
+
+👉 Dùng khi:
+
+nói chung chung (safe verb)
+
+📌 Nghĩa: cải thiện (không nhất thiết tối ưu)
+
+📌 Ví dụ:
+
+This improved overall system performance.
+
+👉 nhẹ hơn “optimize”
+
+📉 5. Reduce – giảm
+
+👉 Dùng khi:
+
+giảm latency, load, data, errors
+
+📌 Nghĩa: làm giảm số lượng/mức độ
+
+📌 Ví dụ:
+
+This helped reduce query latency.
+
+🔍 6. Identify – xác định
+
+👉 Dùng khi:
+
+tìm ra nguyên nhân / bottleneck
+
+📌 Nghĩa: xác định chính xác
+
+📌 Ví dụ:
+
+I identified the root cause of the issue.
+
+👉 thường đi với: root cause
+
+🛠️ 7. Resolve – giải quyết (triệt để)
+
+👉 Dùng khi:
+
+fix xong vấn đề
+
+📌 Nghĩa: giải quyết hoàn toàn
+
+📌 Ví dụ:
+
+I resolved the performance issue.
+
+👉 mạnh hơn “fix”
+
+⚡ 8. Address – xử lý (có hệ thống)
+
+👉 Dùng khi:
+
+xử lý vấn đề (chưa chắc triệt để)
+
+📌 Nghĩa: giải quyết theo hướng tiếp cận
+
+📌 Ví dụ:
+
+I addressed the issue by rewriting the query.
+
+👉 subtle nhưng rất hay dùng trong interview
+
+🛡️ 9. Ensure – đảm bảo
+
+👉 Dùng khi:
+
+nói về reliability, correctness
+
+📌 Nghĩa: đảm bảo điều gì đó xảy ra
+
+📌 Ví dụ:
+
+This ensures data consistency.
+
+👉 cực kỳ hay dùng
+
+✨ 10. Enhance – nâng cao (level cao hơn improve)
+
+👉 Dùng khi:
+
+nâng cấp hệ thống / tính năng
+
+📌 Nghĩa: cải thiện theo hướng nâng cấp
+
+📌 Ví dụ:
+
+This enhanced system scalability.
+
+👉 formal hơn “improve”
 
 ## 4. Cause–Effect Thinking
 
