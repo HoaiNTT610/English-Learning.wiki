@@ -1,3 +1,5 @@
+# Từ vựng
+
 <pre>
 🧠 1. Core Database Concepts (nền tảng)
 Database  /ˈdeɪ.t̬ə.beɪs/ / Database system – hệ cơ sở dữ liệu
@@ -95,4 +97,35 @@ Scalability /ˌskeɪ.ləˈbɪl.ə.t̬i/ – khả năng mở rộng
 Reliability /rɪˌlaɪ.əˈbɪl.ə.t̬i/ – độ tin cậy
 Maintainability – khả năng bảo trì
 Optimization strategy/ˈstræt̬.ə.dʒi/ – chiến lược tối ưu
+</pre>
+
+# Pattern
+<pre>
+🔹 Problem
+I encountered an issue where...
+I noticed that...
+</pre>
+
+<pre>
+🔹 Cause
+This was caused by...
+The root cause was...
+</pre>
+
+<pre>
+🔹 Solution
+To resolve this, I...
+I addressed this by...
+</pre>
+
+<pre>
+🔹 Result
+As a result,...
+This improved...
+</pre>
+
+<pre>
+🔹 Bonus (xịn)
+This helped reduce...
+This ensured...
 </pre>
