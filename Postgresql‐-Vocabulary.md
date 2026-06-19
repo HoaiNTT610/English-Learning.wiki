@@ -545,3 +545,8 @@ BƯỚC 5: Verb Upgrade
 - impact
 - affect
 </pre>
+
+<pre>
+I noticed a performance trade-off in the system.
+This was caused by excessive indexing, which improved read performance but degraded write performance.
+</pre>
