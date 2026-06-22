@@ -21,6 +21,7 @@ Nested subquery – subquery lồng nhau
 Join condition – điều kiện JOIN
 Duplicate rows – dữ liệu trùng lặp
 Selectivity /səˈlek.t̬ɪv/– độ chọn lọc
+resource-intensive queries - Query tiêu tốn nhiều resource
 </pre>
 
 <pre>
